@@ -103,7 +103,8 @@ npx expo start
 
 **Kết quả mong đợi:** Hiển thị danh sách dữ liệu từ API.
 
-![Giao diện ứng dụng](images/01-giao-dien.png)
+<img width="735" height="686" alt="image" src="https://github.com/user-attachments/assets/befd28de-b6cf-44f4-86ba-41c758d9c750" />
+
 
 ### Trường hợp 2: Kiểm tra chức năng tìm kiếm
 
@@ -113,7 +114,8 @@ npx expo start
 
 **Kết quả mong đợi:** Danh sách được lọc theo từ khóa nhập vào.
 
-![Chức năng tìm kiếm](images/03-tim-kiem.png)
+<img width="741" height="655" alt="image" src="https://github.com/user-attachments/assets/375d610d-17ce-4ba7-9bca-fa03098b6020" />
+
 
 ### Trường hợp 3: Kiểm tra trạng thái Loading
 
@@ -122,7 +124,8 @@ npx expo start
 
 **Kết quả mong đợi:** Hiển thị giao diện đang tải dữ liệu.
 
-![Trạng thái Loading](images/04-loading.png)
+<img width="331" height="648" alt="image" src="https://github.com/user-attachments/assets/267ce988-4255-4e6f-924c-24e1685c5748" />
+
 
 ### Trường hợp 4: Kiểm tra lỗi khi mất mạng
 
@@ -132,7 +135,8 @@ npx expo start
 
 **Kết quả mong đợi:** Ứng dụng hiển thị thông báo không thể kết nối máy chủ.
 
-![Thông báo lỗi kết nối](images/05-loi-ket-noi.png)
+<img width="334" height="655" alt="image" src="https://github.com/user-attachments/assets/7838433d-792a-4a37-8d88-48131850e995" />
+
 
 ### Trường hợp 5: Kiểm tra tải lại sau khi có mạng
 
@@ -144,17 +148,31 @@ npx expo start
 
 ## 7. Hình ảnh minh chứng
 
-Các hình ảnh kiểm thử được lưu trong thư mục `images`:
+- 01-giao-dien.png:
 
-- 01-giao-dien.png: Giao diện chính.
-- 02-tai-du-lieu.png: Kết quả tải dữ liệu.
+<img width="610" height="655" alt="image" src="https://github.com/user-attachments/assets/8cff2dc7-e707-4a3c-9a92-8415305df412" />
+
+  
+- 02-tai-du-lieu.png:
+
+<img width="735" height="686" alt="image" src="https://github.com/user-attachments/assets/befd28de-b6cf-44f4-86ba-41c758d9c750" />
+
 - 03-tim-kiem.png: Chức năng tìm kiếm.
+
+<img width="741" height="655" alt="image" src="https://github.com/user-attachments/assets/375d610d-17ce-4ba7-9bca-fa03098b6020" />
+
+
 - 04-loading.png: Trạng thái đang tải.
+
+<img width="331" height="648" alt="image" src="https://github.com/user-attachments/assets/e35e0de1-969d-4ec6-9a0a-65d10be42bd3" />
+
 - 05-loi-ket-noi.png: Trạng thái lỗi khi mất mạng.
+
+<img width="334" height="655" alt="image" src="https://github.com/user-attachments/assets/89670da7-d403-4558-a16c-7bac2e72e6af" />
 
 ## 8. Liên kết dự án
 
-- GitHub: https://github.com/USERNAME/TH02-CourseAPI
+- GitHub: https://github.com/vothanhphuc2809-dot/TH02-CourseAPI
 - Expo Snack: https://snack.expo.dev/@thanhphuc79/th02-courseapi
 
 ## 9. Kết luận
