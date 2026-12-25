@@ -1,11 +1,164 @@
-# Sample Snack app
+# TH02 - COURSE API
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+## 1. Giới thiệu
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+Xây dựng ứng dụng React Native sử dụng REST API để tải và hiển thị danh sách khóa học.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+Ứng dụng sử dụng các Hook của React để quản lý dữ liệu, trạng thái và xử lý lỗi kết nối mạng.
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+**Mục tiêu:**
+- Đọc dữ liệu JSON từ REST API.
+- Sử dụng useState và useEffect.
+- Hiển thị danh sách dữ liệu từ API.
+- Xây dựng trạng thái Loading, Success và Error.
+- Tìm kiếm khóa học theo từ khóa.
+- Hỗ trợ tải lại dữ liệu khi cần thiết.
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## 2. Công nghệ sử dụng
+
+- React Native
+- Expo
+- JavaScript
+- REST API
+- JSON
+- React Hooks (useState, useEffect, useCallback)
+
+## 3. Cấu trúc thư mục
+
+```text
+TH02-CourseAPI/
+├── api/
+│   └── coursesApi.js
+├── assets/
+├── components/
+│   ├── CourseCard.js
+│   ├── SearchBar.js
+│   ├── Loading.js
+│   └── ErrorMessage.js
+├── images/
+├── App.js
+├── package.json
+└── README.md
+```
+
+## 4. Chức năng ứng dụng
+
+### 4.1. Tải dữ liệu từ REST API
+
+Ứng dụng gọi API để lấy danh sách dữ liệu JSON và hiển thị lên màn hình.
+
+### 4.2. Quản lý trạng thái
+
+- Loading: Hiển thị khi đang tải dữ liệu.
+- Success: Thông báo tải dữ liệu thành công.
+- Error: Hiển thị thông báo khi không thể kết nối máy chủ.
+
+### 4.3. Tìm kiếm khóa học
+
+Người dùng nhập từ khóa vào thanh tìm kiếm. Ứng dụng lọc dữ liệu theo tiêu đề và nội dung khóa học.
+
+### 4.4. Làm mới dữ liệu
+
+Người dùng nhấn nút "Làm mới dữ liệu" để gọi API và tải lại danh sách.
+
+## 5. Hướng dẫn cài đặt và chạy ứng dụng
+
+**Bước 1:** Cài đặt Node.js và Expo.
+
+**Bước 2:** Clone repository:
+
+```bash
+git clone https://github.com/USERNAME/TH02-CourseAPI.git
+```
+
+**Bước 3:** Di chuyển vào thư mục dự án:
+
+```bash
+cd TH02-CourseAPI
+```
+
+**Bước 4:** Cài đặt thư viện:
+
+```bash
+npm install
+```
+
+**Bước 5:** Khởi chạy ứng dụng:
+
+```bash
+npx expo start
+```
+
+**Bước 6:** Mở Expo Go trên điện thoại và quét mã QR để chạy ứng dụng.
+
+## 6. Hướng dẫn kiểm thử
+
+### Trường hợp 1: Kiểm tra tải dữ liệu thành công
+
+1. Kết nối Internet.
+2. Mở ứng dụng.
+3. Chờ ứng dụng gọi REST API.
+4. Kiểm tra danh sách khóa học được hiển thị.
+5. Kiểm tra thông báo tải dữ liệu thành công và số lượng kết quả.
+
+**Kết quả mong đợi:** Hiển thị danh sách dữ liệu từ API.
+
+![Giao diện ứng dụng](images/01-giao-dien.png)
+
+### Trường hợp 2: Kiểm tra chức năng tìm kiếm
+
+1. Nhập tên khóa học vào thanh tìm kiếm.
+2. Quan sát danh sách kết quả.
+3. Thay đổi từ khóa tìm kiếm.
+
+**Kết quả mong đợi:** Danh sách được lọc theo từ khóa nhập vào.
+
+![Chức năng tìm kiếm](images/03-tim-kiem.png)
+
+### Trường hợp 3: Kiểm tra trạng thái Loading
+
+1. Khởi động ứng dụng hoặc nhấn nút làm mới.
+2. Quan sát trạng thái trong lúc ứng dụng tải dữ liệu.
+
+**Kết quả mong đợi:** Hiển thị giao diện đang tải dữ liệu.
+
+![Trạng thái Loading](images/04-loading.png)
+
+### Trường hợp 4: Kiểm tra lỗi khi mất mạng
+
+1. Tắt Wi-Fi hoặc ngắt kết nối Internet.
+2. Mở lại ứng dụng hoặc thực hiện tải dữ liệu.
+3. Quan sát thông báo lỗi kết nối.
+
+**Kết quả mong đợi:** Ứng dụng hiển thị thông báo không thể kết nối máy chủ.
+
+![Thông báo lỗi kết nối](images/05-loi-ket-noi.png)
+
+### Trường hợp 5: Kiểm tra tải lại sau khi có mạng
+
+1. Bật lại kết nối Internet.
+2. Nhấn nút thử lại trên thông báo lỗi.
+3. Chờ ứng dụng gọi API.
+
+**Kết quả mong đợi:** Ứng dụng tải dữ liệu thành công và hiển thị danh sách khóa học trở lại.
+
+## 7. Hình ảnh minh chứng
+
+Các hình ảnh kiểm thử được lưu trong thư mục `images`:
+
+- 01-giao-dien.png: Giao diện chính.
+- 02-tai-du-lieu.png: Kết quả tải dữ liệu.
+- 03-tim-kiem.png: Chức năng tìm kiếm.
+- 04-loading.png: Trạng thái đang tải.
+- 05-loi-ket-noi.png: Trạng thái lỗi khi mất mạng.
+
+## 8. Liên kết dự án
+
+- GitHub: https://github.com/USERNAME/TH02-CourseAPI
+- Expo Snack: https://snack.expo.dev/@thanhphuc79/th02-courseapi
+
+## 9. Kết luận
+
+Qua bài thực hành TH02, em đã xây dựng được ứng dụng React Native kết nối REST API, đọc dữ liệu JSON, quản lý trạng thái bằng useState và useEffect, tìm kiếm dữ liệu và xử lý lỗi kết nối mạng.
+
+Ứng dụng đáp ứng các chức năng cơ bản theo yêu cầu bài thực hành.
